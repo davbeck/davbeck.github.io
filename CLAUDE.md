@@ -4,12 +4,21 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Personal website and blog for David Beck built with Jekyll 3.7.4, hosted on GitHub Pages at davidbeck.co.
+Personal website and blog for David Beck built with Jekyll 3.10.0, hosted on GitHub Pages at davidbeck.co.
 
-## Build Commands
+## Local development with Docker
+
+Start Docker Desktop and run `docker compose up --build`. Open http://localhost:4000.
+Jekyll rebuilds on file changes. Refresh the browser to see edits. Restart the
+server after changing `_config.yml` and rebuild the image after changing gems.
+
+Stop with Ctrl+C. To build once into `_site/` without starting a server, run
+`docker compose build` followed by `docker compose run --rm site bundle exec jekyll build`.
+
+## Native build commands
 
 ```bash
-# Install dependencies (requires Ruby 2.6.1 via RVM)
+# Install dependencies (requires Ruby 3.3.6 and Bundler 2.5.0)
 bundle install
 
 # Run local development server at http://localhost:4000

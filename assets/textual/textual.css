@@ -120,16 +120,8 @@ h1 {
 }
 .action {
   display: inline-flex;
-  gap: 20px;
   margin-top: 32px;
-  padding: 16px 24px;
-  background: #fff9ed;
-  border-radius: 32px;
-  color: #751b31;
-  font-weight: 600;
-  text-decoration: none;
 }
-.action:hover { background: #ffdda6; }
 .art {
   position: relative;
   display: grid;
