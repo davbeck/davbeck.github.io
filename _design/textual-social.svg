@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f8f7f4"/>
+  <path d="M80 0h32v198l-16-12-16 12z" fill="#9e383f"/>
+  <path d="M80 534h1040" stroke="#dcd9d2"/>
+  <text x="150" y="112" fill="#353634" font-family="Besley" font-size="36" letter-spacing="-2">Textual</text>
+  <text x="80" y="293" fill="#353634" font-family="Besley" font-size="83" letter-spacing="-4">Make room</text>
+  <text x="80" y="405" fill="#353634" font-family="Besley" font-size="83" letter-spacing="-4">for <tspan fill="#9e383f" font-style="italic">the Word.</tspan></text>
+  <text x="80" y="490" fill="#65645f" font-family="Besley" font-size="24">A Bible app for iPhone and iPad.</text>
+  <text x="80" y="577" fill="#65645f" font-family="Besley" font-size="19">davidbeck.co/textual</text>
+  <image href="../assets/textual/icon.png" x="770" y="163" width="288" height="288"/>
+</svg>
